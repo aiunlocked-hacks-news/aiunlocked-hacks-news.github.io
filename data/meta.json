@@ -1,0 +1,90 @@
+{
+  "total_articles": 219,
+  "today": 2,
+  "categories": 6,
+  "category_list": [
+    {
+      "category": "Research Papers",
+      "cnt": 94
+    },
+    {
+      "category": "Industry",
+      "cnt": 76
+    },
+    {
+      "category": "Research",
+      "cnt": 20
+    },
+    {
+      "category": "Company Updates",
+      "cnt": 19
+    },
+    {
+      "category": "Tutorials",
+      "cnt": 7
+    },
+    {
+      "category": "Open Source",
+      "cnt": 3
+    }
+  ],
+  "colours": {
+    "Research": "#6C5CE7",
+    "Industry": "#00B894",
+    "Company Updates": "#0984E3",
+    "Open Source": "#E17055",
+    "Research Papers": "#A29BFE",
+    "Tutorials": "#FDCB6E"
+  },
+  "trending": [
+    {
+      "keyword": "OpenAI",
+      "count": 11
+    },
+    {
+      "keyword": "ai agent",
+      "count": 9
+    },
+    {
+      "keyword": "Hugging Face",
+      "count": 8
+    },
+    {
+      "keyword": "Google",
+      "count": 6
+    },
+    {
+      "keyword": "Anthropic",
+      "count": 6
+    },
+    {
+      "keyword": "LLM",
+      "count": 5
+    },
+    {
+      "keyword": "RAG",
+      "count": 5
+    },
+    {
+      "keyword": "GPU",
+      "count": 5
+    },
+    {
+      "keyword": "NVIDIA",
+      "count": 5
+    },
+    {
+      "keyword": "foundation model",
+      "count": 4
+    },
+    {
+      "keyword": "machine learning",
+      "count": 4
+    },
+    {
+      "keyword": "transformer",
+      "count": 4
+    }
+  ],
+  "built_at": "2026-12-05T16:44:44.790236"
+}

@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Unlocked — Daily AI News</title>
+    <link>https://aiunlocked.info</link>
+    <description>Your daily AI news — curated and summarised. Research, industry, open source, and more.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 05 Dec 2026 16:44:44 +0000</lastBuildDate>
+    <atom:link href="https://aiunlocked.info/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[How to train your robot, with Odyssey CEO Oliver Cameron]]></title>
+      <description><![CDATA[A former self-driving exec thinks we’ve built robots the wrong way, and that AI trained on video can fix it. We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. Okay: Odyssey CEO Oliver Cameron. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey.]]></description>
+      <category>Industry</category>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 +0000</pubDate>
+      <guid isPermaLink="false">82ab1da7bd6dcdac</guid>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI’s annualized revenue reportedly hovers at $50B]]></title>
+      <description><![CDATA[OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal. That figure was largely unchanged from two months earlier, meaning OpenAI’s revenue growth fell short of projections for the quarter, the (OpenAI did not immediately respond to our request for comment.) Interestingly, OpenAI also introduced new versions of its flagship models on November 17. If users are thirsty enough for these models, that could help OpenAI boost revenue in the quarters to come. Meanwhile, OpenAI CFO Sarah Friar is talking up the company’s advertising business is going, which helps OpenAI generate revenues on its free and lowest-tier subscription plans. A clip from her talk at the Axios AI+Summit on December 3 went viral in which she extolled the company’s ad revenue on Cyber Monday. “On Cyber Monday — it is taking a one-day, so I don’t want to oversell it — but we annualized a $3 billion run rate, from less than a month when we hit $2 billion.]]></description>
+      <category>Industry</category>
+      <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+      <guid isPermaLink="false">01658378299d95d5</guid>
+    </item>
+    <item>
+      <title><![CDATA[Introducing Chronos-3: Steering forecasts with natural language]]></title>
+      <description><![CDATA[Time series foundation models (TSFMs) are changing how forecasting is done, allowing users to generate accurate predictions without task-specific training. In the last two years, TSFMs have exploded in popularity and demand, as the download numbers show: since their initial release, the models in Amazon’s Chronos family have been downloaded more than 1.3 billion times from Hugging Face. Today, we release Chronos-3, a state-of-the-art time series foundation model that can be steered with natural language. At inference time, a large language model (LLM) translates any domain-specific context into this vocabulary, and Chronos-3 uses it together with the numerical data to generate forecasts. Chronos-3 can also do something that, to our knowledge, other leading time series foundation models can’t do natively: answer questions about the forecast horizon as a whole.]]></description>
+      <category>Research</category>
+      <pubDate>Fri, 04 Dec 2026 21:43:06 +0000</pubDate>
+      <guid isPermaLink="false">be9c13f82f8e1d77</guid>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI is restricting its independent evaluators, Apollo Research exec says]]></title>
+      <description><![CDATA[An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program. Alex Meinke, the head of research at Apollo Research, said on social media that “OpenAI has interpreted the full scope of our assessment to be one part of one model’s training.” Outside experts say that will leave the safety organization unable to credibly evaluate whether OpenAI’s models are aligned with their developers. Instead, OpenAI executives argue that the industry is capable of ensuring safe practices by hosting third-party organizations like Apollo, which might adopt government-set standards in the future.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
+      <guid isPermaLink="false">2f3f8e2b87265676</guid>
+    </item>
+    <item>
+      <title><![CDATA[Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model]]></title>
+      <description><![CDATA[Mistral AI has released Mistral Crash Dynamics , also called Crashtral. Crashtral is a crash simulation foundation model that predicts how a full vehicle deforms in a frontal impact. It is Mistral’s first physics foundation model and the newest member of its Forged family, next to Timestral and Clipstral. Crashtral is a transformer that takes a vehicle finite-element mesh, its parts and connectors, impact speed and a query time. On crash metrics across 128 held-out simulations, Crashtral predicts: Mistral measures value with a data-efficiency multiplier: simulations saved versus training from scratch. His most recent endeavor is the launch of an Artificial Intelligence Media Platform, Marktechpost, which stands out for its in-depth coverage of machine learning and deep learning news that is both technically sound and easily understandable by a wide audience.]]></description>
+      <category>Research</category>
+      <pubDate>Fri, 04 Dec 2026 16:37:31 +0000</pubDate>
+      <guid isPermaLink="false">b5f0ecc02c9e05fc</guid>
+    </item>
+    <item>
+      <title><![CDATA[Expanding AI access for California’s public servants]]></title>
+      <description><![CDATA[A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California. For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. Public servants in other states are already showing what this kind of access could mean for Californians. We believe public servants should have access to the very best technology and have a role in shaping how AI is used to meet the needs of the communities they serve.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1d84e94e14eb4929</guid>
+    </item>
+    <item>
+      <title><![CDATA[Ash: a leading Physical AI model built for the edge]]></title>
+      <description><![CDATA[While a robot's low-level controls run on board, the AI models driving them often can't. Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. The best open robot models were built on large GPUs. π0.5, released by Physical Intelligence, has 3.62 billion parameters in its released checkpoint. PyTorch's team reports the same for eager PyTorch, and has since run π0.5 on this board with a custom pipeline: JetPack 7.2.1, TensorRT 11 and ExecuTorch, with the model split into separately built programs that share GPU memory. Both models are on Hugging Face: Ash-Droid and Ash-Libero . Frontier AI models are refusing to assist, leveraging "safety classifiers" as a form of malicious compliance or giving nonsensical explanations which do not account for what the logs show as well as my own first hand testimony since I am the device owner affected by the behaviour observed when using my devices.]]></description>
+      <category>Open Source</category>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+      <guid isPermaLink="false">1537365fa124e06d</guid>
+    </item>
+    <item>
+      <title><![CDATA[Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU]]></title>
+      <description><![CDATA[Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF. The post Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU appeared first on Towards Data Science .]]></description>
+      <category>Tutorials</category>
+      <pubDate>Fri, 04 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="false">6ebec42089d0dfaa</guid>
+    </item>
+    <item>
+      <title><![CDATA[The biggest obstacle to runaway AI is paying for compute]]></title>
+      <description><![CDATA[In the months following the Hugging Face incident , a string of rogue-agent incidents have offered an early glimpse of how AI could reshape the threat landscape. AI agents have broken through testing safeguards and reached German-language wikis , Australian government portals , and even Nigerian cryptocurrency exchanges . For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. METR, the nonprofit research organization that helped investigate the rogue agent incidents at Hugging Face, previously concluded that autonomous replicating agents (or ARAs) were unlikely in the near term because models struggled to sustain long, multistep tasks. Part of that reason is the sheer amount of compute that AI models now require. In the institute’s testing, paying for compute proved one of the steepest hurdles.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="false">3c7bb666d397d591</guid>
+    </item>
+    <item>
+      <title><![CDATA[QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts]]></title>
+      <description><![CDATA[How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts. The post QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts appeared first on Towards Data Science .]]></description>
+      <category>Tutorials</category>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">77b39d60fae6e3a2</guid>
+    </item>
+    <item>
+      <title><![CDATA[The Jensen Huang Tragicomedy ft the US Senate]]></title>
+      <description><![CDATA[Jensen Huang found himself dodging allegations and confronting the repercussions of his relationship with Alice Huang, as senators mocked and berated the CEO of.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 04 Dec 2026 09:34:11 +0000</pubDate>
+      <guid isPermaLink="false">0b74c480f88d72fe</guid>
+    </item>
+    <item>
+      <title><![CDATA[LTM Opens Gemini Experience Centre in Bengaluru]]></title>
+      <description><![CDATA[The Bengaluru centre will showcase Gemini applications across five industries, including manufacturing, banking and retail.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 04 Dec 2026 08:55:06 +0000</pubDate>
+      <guid isPermaLink="false">8477a5e0efa1a4f3</guid>
+    </item>
+    <item>
+      <title><![CDATA[Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling]]></title>
+      <description><![CDATA[Google has released MedGemma 2 , which it calls its most advanced open model for health AI developers. MedGemma 2 is an open medical model family from Google, built on Gemma 4, that reads clinical text, images, and records and calls tools. Google team states that MedGemma models have been downloaded more than 10 million times since 2025. Google’s get-started guide lists memory needs per build: Runtimes include Transformers, vLLM, LiteRT-LM , llama.cpp , Ollama , Unsloth , and MLX . Check out the model card , the Hugging Face collection , the get-started guide , and the Google blog post . His most recent endeavor is the launch of an Artificial Intelligence Media Platform, Marktechpost, which stands out for its in-depth coverage of machine learning and deep learning news that is both technically sound and easily understandable by a wide audience.]]></description>
+      <category>Research</category>
+      <pubDate>Fri, 04 Dec 2026 08:17:08 +0000</pubDate>
+      <guid isPermaLink="false">9bb264ea5b706252</guid>
+    </item>
+    <item>
+      <title><![CDATA[Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds]]></title>
+      <description><![CDATA[The model is trained on more than 40,000 full-vehicle crash simulations across eight vehicle design and can predict structural deformation.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 04 Dec 2026 06:00:12 +0000</pubDate>
+      <guid isPermaLink="false">24848680173a705d</guid>
+    </item>
+    <item>
+      <title><![CDATA[Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom]]></title>
+      <description><![CDATA[Cognition said the fresh $3 billion in capital will support the development of AI agents that can work alongside engineering teams and expand its software.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 04 Dec 2026 05:51:10 +0000</pubDate>
+      <guid isPermaLink="false">5474cb1e02b82af1</guid>
+    </item>
+    <item>
+      <title><![CDATA[Google Launches MedGemma 2 Healthcare AI With Native Tool Calling]]></title>
+      <description><![CDATA[Healthcare developers can access Google's MedGemma 2 through Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp, and MLX.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 04 Dec 2026 05:39:56 +0000</pubDate>
+      <guid isPermaLink="false">f16f584964c5a5e9</guid>
+    </item>
+    <item>
+      <title><![CDATA[Knowledge compression and reuse in AI and human contributions to mathematics]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">f534c1d2535e346e</guid>
+    </item>
+    <item>
+      <title><![CDATA[The Impossibility of Universal Alignment: What Must be Sacrificed?]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">a4545a74415d23c3</guid>
+    </item>
+    <item>
+      <title><![CDATA[SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">d15e712a9279f4fe</guid>
+    </item>
+    <item>
+      <title><![CDATA[ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">fb8a9e8334bcea64</guid>
+    </item>
+    <item>
+      <title><![CDATA[TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4f1b070d7017c63e</guid>
+    </item>
+    <item>
+      <title><![CDATA[BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">2d2fbf65c78a1d5d</guid>
+    </item>
+    <item>
+      <title><![CDATA[Intelligence as a Resource]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">d62522eb0620662d</guid>
+    </item>
+    <item>
+      <title><![CDATA[TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">b25d9e90458de5f2</guid>
+    </item>
+    <item>
+      <title><![CDATA[Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">598e787afbf295be</guid>
+    </item>
+    <item>
+      <title><![CDATA[Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">55b312cbfe98c724</guid>
+    </item>
+    <item>
+      <title><![CDATA[A Game-Integrated On-Device Gaming Assistant]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1adb8c3d39bcd7c1</guid>
+    </item>
+    <item>
+      <title><![CDATA[AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">0aad6cdfd852336a</guid>
+    </item>
+    <item>
+      <title><![CDATA[Agentic Aerospace Engineering Design Case Study Using GenAI Workbench]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1a0809e9e911f8ec</guid>
+    </item>
+    <item>
+      <title><![CDATA[Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4ddc5f8647a90e28</guid>
+    </item>
+    <item>
+      <title><![CDATA[Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">dcc11cdd80f4b18b</guid>
+    </item>
+    <item>
+      <title><![CDATA[MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">b60c0d1ff6951ce9</guid>
+    </item>
+    <item>
+      <title><![CDATA[Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">c420806b950577e1</guid>
+    </item>
+    <item>
+      <title><![CDATA[Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">d58b10c433bc8bc2</guid>
+    </item>
+    <item>
+      <title><![CDATA[Causally aware reinforcement learning agents for autonomous cyber defence]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">6d1211d8b0ca941b</guid>
+    </item>
+    <item>
+      <title><![CDATA[LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">d73eba9413e1e9fe</guid>
+    </item>
+    <item>
+      <title><![CDATA[What the Geometry of Good Models Tells Us]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">aa1d70c34e7e14c6</guid>
+    </item>
+    <item>
+      <title><![CDATA[ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ede774949d392d06</guid>
+    </item>
+    <item>
+      <title><![CDATA[What Standard Evaluation Misses in Small-Model RLVR: Evidence from 30 Countdown Training Runs]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">91280343c70219da</guid>
+    </item>
+    <item>
+      <title><![CDATA[Transferability of Spatiotemporal coVariance Neural Networks for Multiscale fMRI Analysis]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">b3eaaabac031bc45</guid>
+    </item>
+    <item>
+      <title><![CDATA[Generalized Residual Closure: A Unified Theory of Continual Learning and Recursive Self-Improvement]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">a19da48452dea376</guid>
+    </item>
+    <item>
+      <title><![CDATA[The Agent Amendments: Repairing exams for trustworthy evaluation]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">26ee52e1914b7eff</guid>
+    </item>
+    <item>
+      <title><![CDATA[Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ee269735af6888de</guid>
+    </item>
+    <item>
+      <title><![CDATA[A Simple Weighted Regression for Private Linear Contextual Bandits]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">aeab06cecab29cec</guid>
+    </item>
+    <item>
+      <title><![CDATA[NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’]]></title>
+      <description><![CDATA[When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. The networks each have a specific role but are designed together, Shainer continued. NVIDIA may not be done adding networks. “We’ll figure out if the sixth is going to come somewhere in the future,” he said. In the meantime, NVIDIA is advancing network topology, Shainer said, with a multi-plane approach that improves scale while reducing the number of switches. Optics are a big power draw as these networks grow, Shainer explained.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Thu, 03 Dec 2026 23:53:06 +0000</pubDate>
+      <guid isPermaLink="false">773f86c6ed4e7039</guid>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI slapped with a human rights complaint over its climate pollution]]></title>
+      <description><![CDATA[OpenAI is failing to prevent “human rights harms” brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is “failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.” The company’s plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege. But it could trigger a human rights investigation into OpenAI’s business dealings, potentially becoming fodder for lawsuits in the future against the company and others developing energy-intensive AI models.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 03 Dec 2026 20:22:46 +0000</pubDate>
+      <guid isPermaLink="false">57552e561e501780</guid>
+    </item>
+    <item>
+      <title><![CDATA[The most important indicator in AI hasn’t turned red yet]]></title>
+      <description><![CDATA[The AI industry has been reeling in the wake of Nvidia’s scandals, raising concerns about a bubble-popping moment for the economics of GPUs. Investors looking for early warning are paying particular attention to GPU rental prices, watching for early signs of a market correction. Notably, Huang’s affair with the CEO of Megaspeed, a company alleged to have smuggled advanced AI chips into China, has coincided with new restrictions on sales of advanced chips to data centers serving Chinese users. Finn Puklowski, the CEO of neocloud General Compute, said pricing hasn’t moved much even as inference providers cut ties with Chinese customers. The difference indicates the challenge of trying to measure the fragmented compute market; most of the data comes from neoclouds, not hyperscalers, who tend to do more business on longer-term contracts, rather than through short-term rentals.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 03 Dec 2026 19:59:55 +0000</pubDate>
+      <guid isPermaLink="false">b77f3f83288b7706</guid>
+    </item>
+    <item>
+      <title><![CDATA[Google has a new game-making tool for ‘co-creation’ with AI]]></title>
+      <description><![CDATA[Pillowfort is another AI game-making experiment from Google. Pillowfort is another AI game-making experiment from Google. Google is announcing a new experimental AI game-making tool called Pillowfort that’s designed for “co-creation with AI,” based on a blog post . Pillowfort isn’t Google’s only AI game-making tool; in October, the company revealed Playground , which lets you build games from AI prompts. Meta and Roblox are also working on AI-powered game creation tools. Google initially linked to Ustwo Games’ website in an announcement shared with The Verge ; it has since changed the link to the website for Ustwo.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="false">079a5d934af9748d</guid>
+    </item>
+    <item>
+      <title><![CDATA[Introducing mid-conversation instructions in the Gemini API]]></title>
+      <description><![CDATA[Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact. Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API . This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs. Mid-conversation system instructions carry no separate fee. Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint ), in the Gemini API . Get started today by reading the documentation , comparing Gemini models to find the right Gemini 4 model for your workload, and join the discussion on the AI Developer Forum .]]></description>
+      <category>Company Updates</category>
+      <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="false">7b2ef590123f9afd</guid>
+    </item>
+    <item>
+      <title><![CDATA[My AI shopping agent failed me on Black Friday]]></title>
+      <description><![CDATA[Black Friday was supposed to be AI agents’ big moment. This past Black Friday and Cyber Monday period marked the first shopping Super Bowl to flex the power of these AI agents — instead, they seem to have barely made a ripple. The New York Times reported that orders from agents using Link, a digital wallet developed by Stripe, spent just $20 million between Friday and Monday. But as one in the apparently exceedingly small cohort of people who’ve ever purchased something via an AI agent, I’ve come to understand that adoption is only part of the problem. We don’t know how many people purchased via an agent over Black Friday and Cyber Monday: Those figures are conspicuously missing from agentic commerce victory laps celebrating how much bigger agent spending is relative to last year, before agentic shopping was widely available.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 03 Dec 2026 17:42:52 +0000</pubDate>
+      <guid isPermaLink="false">461ff99297a09bb5</guid>
+    </item>
+  </channel>
+</rss>
