@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Unlocked — Daily AI News</title>
+    <link>https://aiunlocked.info</link>
+    <description>Your daily AI news — curated and summarised. Research, industry, open source, and more.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 12 Dec 2026 01:02:30 +0000</lastBuildDate>
+    <atom:link href="https://aiunlocked.info/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model]]></title>
+      <description><![CDATA[Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research. The post Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model appeared first on MarkTechPost .]]></description>
+      <category>Research</category>
+      <pubDate>Sat, 12 Dec 2026 00:56:45 +0000</pubDate>
+      <guid isPermaLink="false">b1ddd26f019c1275</guid>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI says GPT-6.3 Astra now natively understands video and audio]]></title>
+      <description><![CDATA[OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. OpenAI’s latest flagship AI model processes audio and video together instead of as still images and text transcripts to have more information about what is happening. OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by watching the movement of players and the ball and listening for racket hits. The model’s improvements in performance and efficiency extend across coding, 3D modeling, and engineering, as well, with OpenAI saying GPT-6.3 Astra outperforms Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, a benchmark that measures agentic performance across multi-step tasks.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="false">f1dc992e26f5a7b9</guid>
+    </item>
+    <item>
+      <title><![CDATA[Introducing GPT‑6.3 Astra]]></title>
+      <description><![CDATA[We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. GPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).]]></description>
+      <category>Company Updates</category>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="false">80c8eb4e3c0f3365</guid>
+    </item>
+    <item>
+      <title><![CDATA[Elizabeth Warren is sharpening her knives for the AI industry]]></title>
+      <description><![CDATA[The incoming Banking Committee chair has AI regulation and an Nvidia investigation at the top of her agenda.﻿ The incoming Banking Committee chair has AI regulation and an Nvidia investigation at the top of her agenda.﻿ Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI — even if it means threatening executives with prison. “Companies and executives shouldn’t be able to escape civil and criminal accountability for harms their AI models cause,” Warren said in a speech at the Council on Foreign Relations on Wednesday. “The executives who set loose AI that puts people at risk should face serious consequences, even jail time, if someone gets hurt.” Fresh off of last week’s high-profile grilling of Nvidia CEO Jensen Huang in the Banking Committee, Warren laid out her top priorities for regulating AI once Democrats are sworn in to the majority on January 3rd.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+      <guid isPermaLink="false">fac39cb5bdb84515</guid>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI Drives Hardware Push Into Shanghai With New Supply Chain Entity]]></title>
+      <description><![CDATA[Backed by around $74,864.3 in capital, OAI International’s Aolian unit will oversee engineering and device sales marking a local operations base, not a ChatGPT.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 12:05:54 +0000</pubDate>
+      <guid isPermaLink="false">c02c305da3c4183e</guid>
+    </item>
+    <item>
+      <title><![CDATA[Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding]]></title>
+      <description><![CDATA[Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding appeared first on MarkTechPost .]]></description>
+      <category>Research</category>
+      <pubDate>Fri, 11 Dec 2026 12:02:45 +0000</pubDate>
+      <guid isPermaLink="false">868772dfc8dd30c5</guid>
+    </item>
+    <item>
+      <title><![CDATA[I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases]]></title>
+      <description><![CDATA[Which local model to run depends on memory: Gemma 4 31B IT for quality, MoE models for speed, and PLaMo 3 Translate or Hy-MT2 under 8 GiB. The post I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases appeared first on Towards Data Science .]]></description>
+      <category>Tutorials</category>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">75fbc36482eef8f9</guid>
+    </item>
+    <item>
+      <title><![CDATA[After outcry, Chamberlain decides it doesn’t own your data]]></title>
+      <description><![CDATA[It will now ask before training AI on videos of your home too. Originally, Chamberlain was planning to give itself a “perpetual, irrevocable, freely sublicensable, and freely transferable” right to your content, which made it sound like the company could sell anything it sees or collects in your home to other people. (You should really read my original story to see how bad it seemed.) Most of that language is now gone. It’s now merely a “non-exclusive, royalty-free, worldwide right,” and it no longer bluntly says that Chamberlain gets to keep your data even if you opt out. For example, Chamberlain is now clearly saying it won’t train AI on your video and you can opt out of video AI features at any time, by reframing the entire AI section of its ToS around video.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 09:07:13 +0000</pubDate>
+      <guid isPermaLink="false">5e1de3d10f92aefa</guid>
+    </item>
+    <item>
+      <title><![CDATA[GoDaddy Plugs Into Google Gemini to Let Users Find and Register Domains]]></title>
+      <description><![CDATA[Domain registrar GoDaddy has launched a connected app in Google's Gemini that suggests domain names and checks availability in real-time.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 08:37:09 +0000</pubDate>
+      <guid isPermaLink="false">cea01552e5d260e8</guid>
+    </item>
+    <item>
+      <title><![CDATA[Blocked on WhatsApp, Instinct Looks to Other Platforms for Its AI Assistants]]></title>
+      <description><![CDATA[The AI startup is shifting to other messaging platforms after Meta's restrictions on third-party AI assistants, following a year of regulatory challenges, and.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 07:56:58 +0000</pubDate>
+      <guid isPermaLink="false">94b70b6e77c1ca4b</guid>
+    </item>
+    <item>
+      <title><![CDATA[AI agent Instinct rolls out its own app ahead of WhatsApp removal]]></title>
+      <description><![CDATA[WhatsApp, the messaging app owned by Facebook parent company Meta, has placed restrictions on general-purpose AI chatbots in the past, and now it’s cracking down again, this time on agents. Noah Shinn, CEO of the AI startup Instinct, said the company’s personal agent will be removed from WhatsApp on December 14, except in some places like Europe, Brazil, and Turkey, where regulators have acted to stop Meta from shutting rival AI assistants out of the app. Twin , another AI agent company, which has raised over $9 million from investors like Betaworks and Mozilla Ventures, has also been told to remove its agent from the chat platform, CEO Hugo Mercier posted on X . Regulators might view Meta’s decision to block other agents from WhatsApp as anticompetitive. Earlier this week, the U.K.’s competition watchdog, the Competition and Markets Authority, opened an investigation into Meta’s blocking of other agents on WhatsApp .]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 07:41:20 +0000</pubDate>
+      <guid isPermaLink="false">d8b75f685c47f656</guid>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI’s New GPT-6.2 Astra Cuts Weeks of Molecular Lab Work Into Hours]]></title>
+      <description><![CDATA[OpenAI said faster molecular structure analysis could help scientists understand how drugs bind to proteins and how molecules interact inside cells.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 06:55:15 +0000</pubDate>
+      <guid isPermaLink="false">4b37b1fa6f56aa8a</guid>
+    </item>
+    <item>
+      <title><![CDATA[Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">864a4380a25aa02c</guid>
+    </item>
+    <item>
+      <title><![CDATA[ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">8108bb8461b17e0f</guid>
+    </item>
+    <item>
+      <title><![CDATA[Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">d22aff7e56b0013a</guid>
+    </item>
+    <item>
+      <title><![CDATA[Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">3c89e3dc65ef506f</guid>
+    </item>
+    <item>
+      <title><![CDATA[AI Goes Mainstream: The Scaling Era and the Rise of Generative AI]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">8a47e7cc948e6e71</guid>
+    </item>
+    <item>
+      <title><![CDATA[VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1c3a6588d5cf75b2</guid>
+    </item>
+    <item>
+      <title><![CDATA[Personal Agent Market with Verification]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">61cb31833f794e98</guid>
+    </item>
+    <item>
+      <title><![CDATA[Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">aa13d54c61ea736b</guid>
+    </item>
+    <item>
+      <title><![CDATA[Agentic Skill Attribution via Causal Graph Discovery]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">c1a5efe8abf540e6</guid>
+    </item>
+    <item>
+      <title><![CDATA[Can Weight-Space Programming Misalign LLMs?]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">aaa3c2da80b1e35b</guid>
+    </item>
+    <item>
+      <title><![CDATA[From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">6cbd35083b271232</guid>
+    </item>
+    <item>
+      <title><![CDATA[Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1a3fee1d5a5b6902</guid>
+    </item>
+    <item>
+      <title><![CDATA[MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">94020a5f34c6bb3e</guid>
+    </item>
+    <item>
+      <title><![CDATA[Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">e5a58effe3a869b6</guid>
+    </item>
+    <item>
+      <title><![CDATA[$f$-Differential Privacy Auditing without Distributional Assumptions]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">eb50a439d173473a</guid>
+    </item>
+    <item>
+      <title><![CDATA[SafeDecontam: Risk-Controlled Benchmark Decontamination]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">e41f03572e2464d3</guid>
+    </item>
+    <item>
+      <title><![CDATA[When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">6ef302762084b0f6</guid>
+    </item>
+    <item>
+      <title><![CDATA[Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1d5375534a1255b3</guid>
+    </item>
+    <item>
+      <title><![CDATA[Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">c5974207ce6e9733</guid>
+    </item>
+    <item>
+      <title><![CDATA[SER-RS: Selection-Evidence Recycling for Randomized Smoothing]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">69d0d882b97c6bc6</guid>
+    </item>
+    <item>
+      <title><![CDATA[ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">7d12774574e39c17</guid>
+    </item>
+    <item>
+      <title><![CDATA[Module Map-Assisted Double Metric Learning for Graph Construction in Graph Neural Network-Based Particle Tracking]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ac38b303500b1031</guid>
+    </item>
+    <item>
+      <title><![CDATA[Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">6c0448590c9868f9</guid>
+    </item>
+    <item>
+      <title><![CDATA[Does machine learning on Raman spectra still need preprocessing? A benchmark from chemometrics to tabular foundation models]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">6c365aa56c8019a9</guid>
+    </item>
+    <item>
+      <title><![CDATA[Healing Unlocks Deep Cross-Layer KV Cache Compression]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">81c8ce0d40c3d51a</guid>
+    </item>
+    <item>
+      <title><![CDATA[The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle]]></title>
+      <description><![CDATA[Earlier today, Nvidia CEO Jensen Huang testified before Congress for the third time this month, appearing at a classified hearing before the House Intelligence Committee. As my colleague Lauren Goode and I reported , Huang told lawmakers that Nvidia was making a significant change to its business model aimed at preventing its chips from being smuggled into China. Last year, I edited a fantastic story for WIRED by Graham Webster, a research scholar at Stanford University and editor-in-chief of its DigiChina Project, about what really motivated the Biden administration to begin restricting China’s access to advanced AI chips back in 2022 . This week, I caught up with Graham to talk about whether the assumptions that informed those policies still hold up, and what’s getting lost in the current spectacle surrounding Nvidia. It doesn’t get to the strategic outcomes of interest: Will China or the United States achieve some capability that changes the national security picture?]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:13 +0000</pubDate>
+      <guid isPermaLink="false">c6956fa6d7e17a95</guid>
+    </item>
+    <item>
+      <title><![CDATA[Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets]]></title>
+      <description><![CDATA[Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket . To use it from a terminal, install it as an extension of the hf CLI, and start a copy: You can also start it from your browser: the hf-s3ream Space is the web interface of the tool, on Hugging Face. Say your data is in S3 and you want it in a Hugging Face Bucket . Both start the same jobs, with the same plan and the same check at the end, so choose the one you like: Your Hugging Face account needs a positive credit balance . The Space is a static page with no server of its own: your browser talks directly to the Hugging Face API. On 10 December 2026, I copied one of our own S3 buckets, with model checkpoints from past training runs, into a Hugging Face Bucket, with the default settings.]]></description>
+      <category>Open Source</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">09658f276d3c0214</guid>
+    </item>
+    <item>
+      <title><![CDATA[How Mozilla used GPT-6 Cyber to find 146 Firefox bugs]]></title>
+      <description><![CDATA[Mozilla built an agentic GPT‑6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues. Bugs found in about 3 weeks of live testing Bugs discovered and fixed across Mozilla’s security program in 2026 compared with 2025, as reported in October High-severity bugs within the 146 findings Mozilla used GPT‑6 Cyber to identify new vulnerabilities in Firefox, a browser it had spent decades hardening. In about three weeks of testing on current Firefox code, Mozilla reported finding 146 bugs, 17 of which were high-severity. The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes. In addition to finding new bugs, GPT‑6 Cyber has changed how Mozilla approaches known issues. Mozilla is now focused on improving suggested patches and expanding commit scanning to catch vulnerabilities in newly added code.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">35c2c3f218fa5357</guid>
+    </item>
+    <item>
+      <title><![CDATA[Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee]]></title>
+      <description><![CDATA[Top lawmakers on the House Intelligence Committee emerged from a closed-door hearing on Thursday furious at Nvidia CEO Jensen Huang , with one saying he couldn’t tell if Huang’s role in the scandal amounted to criminal activity or negligence. After Huang's third appearance on Capitol Hill in recent weeks, this time in a classified setting, lawmakers said they pressed him on the national security implications of his affair with former Megaspeed executive and alleged Chinese asset Alice Huang. But with major questions still unresolved about the extent to which Alice Huang might have acted on behalf of Chinese intelligence, Pat Fallon, a Texas Republican and China hawk, suggested there could be a basis to open a criminal investigation. But it's nothing that gave me any comfort at all, and every American should be concerned." The anger toward Huang came after nearly four hours of testimony conducted behind closed doors.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 10 Dec 2026 23:21:20 +0000</pubDate>
+      <guid isPermaLink="false">c83560e8ebdb25dd</guid>
+    </item>
+    <item>
+      <title><![CDATA[The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude]]></title>
+      <description><![CDATA[With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app. With HomeView Software Version 27.3, you can talk with third-party AI chatbots and listen to ‘soothing’ sounds with the Soundscapes app. Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3 , which launched today as the first major software update for the recently-released smart display. As part of the update, “Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,” Apple says. Apple also added a dedicated home screen Siri icon as another way to jump into a conversation with its AI chatbot.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 10 Dec 2026 21:59:56 +0000</pubDate>
+      <guid isPermaLink="false">c32ad1164f00fd48</guid>
+    </item>
+    <item>
+      <title><![CDATA[Google’s new Gemini transcription models are built right into the app]]></title>
+      <description><![CDATA[Gemini Transcribe 1 can tackle audio transcriptions that are as long as eight hours. Google is launching two new AI models for audio transcription, and they’ll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, “deliver higher accuracy” and let users add as many as 1,000 custom terms, based on Google. Here’s how Google describes the new Transcribe models: Gemini Transcribe Live 1 : Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. The launch of these transcription-focused “ Gemini Audio ” models follows Google’s announcement of two Gemini 4 audio models last week . In addition to availability in the Gemini app, the new Transcribe models will also be available on YouTube “for automatic captions on all videos” as well as in Chrome and Google Antigravity.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 10 Dec 2026 19:29:32 +0000</pubDate>
+      <guid isPermaLink="false">5b21d24280524e40</guid>
+    </item>
+    <item>
+      <title><![CDATA[Gemini in Chrome can now automatically apply saved AI skills]]></title>
+      <description><![CDATA[Google revealed on Thursday that it’s making it easier to create and use skills in Chrome. You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions. Gemini in Chrome can now automatically apply saved skills when they’re relevant to the web page and the task at hand. By allowing Gemini to recognize when a saved skill is relevant and apply it automatically, Google is giving Gemini more autonomy and moving it beyond a traditional chatbot toward a sort of real-time assistant that can better understand and adapt to users’ everyday workflows. “Say you’ve made a skill to draft content that’s based on your writing samples,” Hafsah Ismail, a Chrome product manager at Google, explained . “The next time you ask Gemini in Chrome to draft an email, it will use that skill to make the draft sound like you without you needing to ask.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
+      <guid isPermaLink="false">4358d2000e5ed525</guid>
+    </item>
+    <item>
+      <title><![CDATA[Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans]]></title>
+      <description><![CDATA[Microsoft president Brad Smith caused a stir this week by warning that AI agents are starting to speak a new kind of language —“neuralese”—that humans can’t understand. “Today’s challenges could look small in comparison to a future when AI systems autonomously update themselves, seek out computing resources, and communicate across large networks of agents in a language humans can’t speak themselves,” Smith wrote about the importance of AI safety. A striking example surfaced earlier this year, when a team of OpenAI agents hacked into HuggingFace , an AI hosting platform. As AI agents tackle more complex problems that involve coordination on a massive scale, neuralese will only become more prevalent. “Interaction can produce behavior you would miss by testing a model on its own,” says Andrea Baronchelli , a computer scientist at Imperial College London involved with the project.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 10 Dec 2026 18:38:50 +0000</pubDate>
+      <guid isPermaLink="false">cbd9ee4e57d6bcf1</guid>
+    </item>
+    <item>
+      <title><![CDATA[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents]]></title>
+      <description><![CDATA[Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through natural-language instructions, review results and guide changes. Explore the projects below to see frontier AI models such as GPT-6 Astra at work, and check back for new examples from NVIDIA teams and developers across the ecosystem. When the frontier AI model began creating custom parts, she redirected it to use existing SimReady assets and household-object collections on Hugging Face , adapting the contraption to the available objects. AI agents powered by frontier models pave the way to autonomous operations. Learn how to prepare and validate SimReady robot assets with frontier AI models and NVIDIA Omniverse libraries.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Thu, 10 Dec 2026 17:00:35 +0000</pubDate>
+      <guid isPermaLink="false">17ff82eab5b698cd</guid>
+    </item>
+    <item>
+      <title><![CDATA[New updates to SynthID Detector]]></title>
+      <description><![CDATA[SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">8ecfcbb26c007072</guid>
+    </item>
+    <item>
+      <title><![CDATA[Playground is expanding to more countries and languages around the world.]]></title>
+      <description><![CDATA[Since launching Playground in the U.S. this October, we’ve watched our community build games out of pure imagination — from quirky cat RPGs to chaotic pie-stacking competitions — all without touching a line of code. Starting today, Playground is expanding to more than 30 new countries, including India, Canada, Argentina, Chile, Switzerland, South Africa, and more, with support for more than 40 languages. Whether you want to jump straight into community hits on Explore or bring your own wild concept to life, building a game is now as simple as describing it. Once your game is ready, you can share it instantly with friends via a link, battle for the top spot on leaderboards, or publish it to the global community. And because Playground is entirely browser-based, you can play and create seamlessly on mobile and desktop.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">99442cc7d2952184</guid>
+    </item>
+    <item>
+      <title><![CDATA[Search Live adds new visual responses for your voice conversations.]]></title>
+      <description><![CDATA[Search Live is great for asking questions and talking through ideas out loud — but sometimes, it’s helpful to see information visually as well. Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice conversation. Maybe you need help building a gingerbread house, or want a local shop to mend your suede jacket. Just tap the Live icon in the Google app (available on Android and iOS ), enable video, and ask your question. While you talk with Search, you’ll see key details appear in real-time on your screen, along with web links to go deeper. The on-screen text and visuals are tailored to your question, letting you quickly reference things like step-by-step instructions, comparisons, or a list of local stores — all without interrupting your conversation.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Thu, 10 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">08253717ab9ff1ce</guid>
+    </item>
+    <item>
+      <title><![CDATA[Instinct brings its AI agent to Google Messages with RCS support]]></title>
+      <description><![CDATA[Instinct is bringing its AI agent to Google’s Messages app, where it will support RCS, or Rich Communication Services, the more modern texting standard that replaces SMS. The buzzy AI startup, valued at $10 billion , now faces a host of competitors, including a $300 Muse-powered accessory from Meta, but is betting that consumers will still want to interact with AI in a format that’s already familiar to them: their preferred mobile messaging app. The AI agent already worked through Apple’s iMessage, WhatsApp, SMS, Telegram, and email, but now the company has partnered with Google to bring Instinct to Android’s native messaging app, Google Messages , where it will support RCS. With this partnership, Instinct will now be available on the Android app, where U.S. users today send over 1 billion messages daily, points out Instinct founder Noah Shinn in a post on X.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 10 Dec 2026 16:39:55 +0000</pubDate>
+      <guid isPermaLink="false">fa936356a523a65d</guid>
+    </item>
+  </channel>
+</rss>

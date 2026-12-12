@@ -1,0 +1,90 @@
+{
+  "total_articles": 240,
+  "today": 1,
+  "categories": 6,
+  "category_list": [
+    {
+      "category": "Research Papers",
+      "cnt": 124
+    },
+    {
+      "category": "Industry",
+      "cnt": 74
+    },
+    {
+      "category": "Company Updates",
+      "cnt": 23
+    },
+    {
+      "category": "Research",
+      "cnt": 11
+    },
+    {
+      "category": "Tutorials",
+      "cnt": 5
+    },
+    {
+      "category": "Open Source",
+      "cnt": 3
+    }
+  ],
+  "colours": {
+    "Research": "#6C5CE7",
+    "Industry": "#00B894",
+    "Company Updates": "#0984E3",
+    "Open Source": "#E17055",
+    "Research Papers": "#A29BFE",
+    "Tutorials": "#FDCB6E"
+  },
+  "trending": [
+    {
+      "keyword": "LLM",
+      "count": 11
+    },
+    {
+      "keyword": "Gemini",
+      "count": 10
+    },
+    {
+      "keyword": "Google",
+      "count": 9
+    },
+    {
+      "keyword": "ai agent",
+      "count": 9
+    },
+    {
+      "keyword": "OpenAI",
+      "count": 8
+    },
+    {
+      "keyword": "GPT",
+      "count": 8
+    },
+    {
+      "keyword": "NVIDIA",
+      "count": 7
+    },
+    {
+      "keyword": "TPU",
+      "count": 6
+    },
+    {
+      "keyword": "AI startup",
+      "count": 5
+    },
+    {
+      "keyword": "Meta",
+      "count": 4
+    },
+    {
+      "keyword": "machine learning",
+      "count": 4
+    },
+    {
+      "keyword": "autonomous",
+      "count": 4
+    }
+  ],
+  "built_at": "2026-12-12T01:02:30.042233"
+}
