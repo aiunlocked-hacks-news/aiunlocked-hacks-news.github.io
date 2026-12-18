@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Unlocked — Daily AI News</title>
+    <link>https://aiunlocked.info</link>
+    <description>Your daily AI news — curated and summarised. Research, industry, open source, and more.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 18 Dec 2026 14:36:48 +0000</lastBuildDate>
+    <atom:link href="https://aiunlocked.info/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’]]></title>
+      <description><![CDATA[Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’ Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’ Anthropic says its Claude AI agents have generated “tens of thousands” of potential discoveries in biology. Now, the company needs human scientists to help test Claude’s “conjectures” out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of “thousands of Claude agents” to analyze publicly available genomics data and suggest new hypotheses. The potential discoveries, some of which have been published in an open catalog called Claude Conjectures , “spans the tree of life,” Anthropic said, with ideas concerning animals, plants, viruses, fungi, archaea, and bacteria, as well as broader topics like the origins of complex cells and the chemistry of DNA.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 13:00:03 +0000</pubDate>
+      <guid isPermaLink="false">1791d93828d7869e</guid>
+    </item>
+    <item>
+      <title><![CDATA[E2E Networks Enters AI Agent Compute Market with BlazeBox Launch]]></title>
+      <description><![CDATA[The platform supports Python 3.12 and Node 22 templates, with computing configurations ranging from one virtual CPU and 1 GB of memory to four virtual CPUs and.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 12:45:06 +0000</pubDate>
+      <guid isPermaLink="false">5542fe531c74acab</guid>
+    </item>
+    <item>
+      <title><![CDATA[Teradyne Robotics Sets up Bengaluru Hub as Electronics Automation Demand Grows]]></title>
+      <description><![CDATA[The company has opened a Bengaluru facility combining robotics research, physical AI development, application testing, training and technical support for Indian.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 12:42:43 +0000</pubDate>
+      <guid isPermaLink="false">c1889a3dfb1e7122</guid>
+    </item>
+    <item>
+      <title><![CDATA[The Open-Source AI Tools That Changed How Developers Built in 2026]]></title>
+      <description><![CDATA[From autonomous agents and coding assistants to inference engines, persistent memory and decision models, a new generation of developer-built tools is reshaping.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 12:37:35 +0000</pubDate>
+      <guid isPermaLink="false">d778b152373c7ca0</guid>
+    </item>
+    <item>
+      <title><![CDATA[Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting]]></title>
+      <description><![CDATA[There are currently some 13 million users paying to learn on Duolingo, which along with language modules offers courses on math, music, and chess. Users opposed to this approach vowed to walk away after years on the platform, which has used large language models to “ create lessons faster ” since at least 2023, per its corporate blog. In this system, lessons themselves drain a free user’s Energy, though it can be replenished by waiting a day or stringing together multiple correct answers. “You can always watch a rewarded ad to earn back some Energy, or buy an Energy refill using gems,” Duolingo’s blog explains —gems being an in-app currency you can collect by reaching milestones or completing quests. (Gems can also be purchased in bundles .) David Nails, a Duolingo user with nearly 600 days of Italian learning under his belt, tells WIRED that the Energy arrangement is “so limiting” that it has impeded his studies.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">323d6e80dfb5bfcd</guid>
+    </item>
+    <item>
+      <title><![CDATA[Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge]]></title>
+      <description><![CDATA[Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces. The post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on Towards Data Science .]]></description>
+      <category>Tutorials</category>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">3b253a6d09fa0dc8</guid>
+    </item>
+    <item>
+      <title><![CDATA[E2E Networks Adds Over 1,000 NVIDIA Blackwell GPUs]]></title>
+      <description><![CDATA[AI-first cloud provider E2E Networks said the new cluster is now live across its three platforms—TIR, Jarvislabs.ai, and BlazeInfer.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 11:59:14 +0000</pubDate>
+      <guid isPermaLink="false">849adbba099b9ae9</guid>
+    </item>
+    <item>
+      <title><![CDATA[Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models]]></title>
+      <description><![CDATA[Mistral AI released Mistral 5 Flash and Mistral 5 Nano as open-weight previews . Mistral 5 Flash is a 422.1B-parameter open-weight MoE model from Mistral AI that activates 24.1B parameters per token. That places them 3rd and 5th among open-weight models. The weights use the Mistral 5 Ecosystem Open-Weight License, a modified MIT license. Check out the Mistral 5 announcement , the Flash model card , the Nano model card and the vLLM fork .. His most recent endeavor is the launch of an Artificial Intelligence Media Platform, Marktechpost, which stands out for its in-depth coverage of machine learning and deep learning news that is both technically sound and easily understandable by a wide audience.]]></description>
+      <category>Research</category>
+      <pubDate>Fri, 18 Dec 2026 08:24:50 +0000</pubDate>
+      <guid isPermaLink="false">c914171bd8026596</guid>
+    </item>
+    <item>
+      <title><![CDATA[Where India's Deep Tech Money Went in 2026]]></title>
+      <description><![CDATA[From a $100 million space tech round to investments in quantum computing and AI chips, investors backed companies building India’s next-generation technology.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 07:14:30 +0000</pubDate>
+      <guid isPermaLink="false">a12a7f1b9d2fc7af</guid>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger]]></title>
+      <description><![CDATA[Subscribers say the change is forcing them to ration access to reasoning models, coding tools and image generation despite paying for separate workflows.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 05:51:05 +0000</pubDate>
+      <guid isPermaLink="false">050fee40bd23073a</guid>
+    </item>
+    <item>
+      <title><![CDATA[Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi]]></title>
+      <description><![CDATA[Mistral 5 Nano and Flash models were developed on NVIDIA’s DSX AI Factory Platform as part of the Nemotron Coalition. The models are available in preview.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 05:30:11 +0000</pubDate>
+      <guid isPermaLink="false">eddea778ce6af8f9</guid>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App]]></title>
+      <description><![CDATA[Anthropic has also increased the number of languages supported by Claude’s dictation feature from 23 to 60. Claude is also extending its capabilities to Indian.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 05:12:54 +0000</pubDate>
+      <guid isPermaLink="false">55257e2899cf26d8</guid>
+    </item>
+    <item>
+      <title><![CDATA[LeShell: Planning on the Gaussian Shell of LeWorldModel]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ecf0a83ebcd4656e</guid>
+    </item>
+    <item>
+      <title><![CDATA[Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">971c0ae534f954fe</guid>
+    </item>
+    <item>
+      <title><![CDATA[$\mathbf{CoreX}$-RdNN: A Unified Framework for Stable, Balanced, and Structured Shallow \& ensemble deep Randomized Learning]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">b0770950a75cef92</guid>
+    </item>
+    <item>
+      <title><![CDATA[Model Compression and Inference Acceleration for Large Language Models: A Survey]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">848be058d80da1d1</guid>
+    </item>
+    <item>
+      <title><![CDATA[Landau theory of regularized neural networks: critical exponents and initialization]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">f713e93022f1e6b5</guid>
+    </item>
+    <item>
+      <title><![CDATA[Heterogeneous Graph Reinforcement Learning with Edge Pruning and Rollout Enhancement for Dual-Resource Constrained Lithography Scheduling]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4d980622afad9844</guid>
+    </item>
+    <item>
+      <title><![CDATA[Learning a Distribution Can Be Exponentially Easier Than Learning Its Score]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">f16f451352904449</guid>
+    </item>
+    <item>
+      <title><![CDATA[On Target Update Schedules in Q-learning Under Independent and Markovian Sampling]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">a56241adb519a370</guid>
+    </item>
+    <item>
+      <title><![CDATA[X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">78c6ab42826961c7</guid>
+    </item>
+    <item>
+      <title><![CDATA[Robust Class-Incremental Learning from Noisy Data]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">0eb3895d18b50f63</guid>
+    </item>
+    <item>
+      <title><![CDATA[A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">eb50e4dfcdd2498a</guid>
+    </item>
+    <item>
+      <title><![CDATA[Reliable Activation Steering under Sampling]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">a975f63c4e5ec5b4</guid>
+    </item>
+    <item>
+      <title><![CDATA[From Assistants to Coworkers: AI Agents in the Enterprise]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">184ed31e32976015</guid>
+    </item>
+    <item>
+      <title><![CDATA[Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">af91f4a498e8408e</guid>
+    </item>
+    <item>
+      <title><![CDATA[Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">a7761396e6fe66e1</guid>
+    </item>
+    <item>
+      <title><![CDATA[The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">eb0d8c336ee6a27d</guid>
+    </item>
+    <item>
+      <title><![CDATA[acumen: optimizing package-specific agentic skills]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">d24217cc551055aa</guid>
+    </item>
+    <item>
+      <title><![CDATA[Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4f841ada2cb3c7cf</guid>
+    </item>
+    <item>
+      <title><![CDATA[From Claims to Context: Holistic Information Verification Requires Contextual Signals]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">357abf4a471777f5</guid>
+    </item>
+    <item>
+      <title><![CDATA[Uncovering the Agentic Cost of Low-Rank Compression]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">f1a10bf2dd382bbc</guid>
+    </item>
+    <item>
+      <title><![CDATA[MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">5b3510bf9aee6f91</guid>
+    </item>
+    <item>
+      <title><![CDATA[Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">152fe32865607439</guid>
+    </item>
+    <item>
+      <title><![CDATA[PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">e301f137a2029ac3</guid>
+    </item>
+    <item>
+      <title><![CDATA[Inference Scaling]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">76906ceb29dfe160</guid>
+    </item>
+    <item>
+      <title><![CDATA[Agentic AI Got Its Own Exams in 2026. Here's What is Tested]]></title>
+      <description><![CDATA[A 2026 review of agentic AI certifications from Anthropic, Google, Microsoft, GitHub, NVIDIA, LangChain and ADaSci: format, price, validity and gaps.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 04:30:00 +0000</pubDate>
+      <guid isPermaLink="false">0fd8cde14864d873</guid>
+    </item>
+    <item>
+      <title><![CDATA[CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises]]></title>
+      <description><![CDATA[There’s Grok Bot by xAI, dots by OpenAI, Claude Cowork by Anthropic and Muse by Meta. CopilotKit has released OpenBot (open.bot) , an open-source agent workspace that teams can self-host and fully customize to work with any model and any agentic stack. Rolling one out across an enterprise is harder because of three core problems: OpenBot (open.bot) is CopilotKit’s answer to all three. You can use any model, such as OpenAI, Claude, Gemini and Grok, including open ones like Kimi, DeepSeek, Qwen, Nemotron and Mistral via any OpenAI-compatible server. OpenBot has comparisons with 12 AI Agents , including Grok Bot , OpenAI dots, Claude Cowork, Meta Muse, OpenClaw, Hermes Agent, Paperclip, Cursor, Devin, Manus, Viktor and Instinct. His most recent endeavor is the launch of an Artificial Intelligence Media Platform, Marktechpost, which stands out for its in-depth coverage of machine learning and deep learning news that is both technically sound and easily understandable by a wide audience.]]></description>
+      <category>Research</category>
+      <pubDate>Fri, 18 Dec 2026 02:26:21 +0000</pubDate>
+      <guid isPermaLink="false">beb63de6a6d281e3</guid>
+    </item>
+    <item>
+      <title><![CDATA[Thinking Machines launches its real-time AI model in limited preview]]></title>
+      <description><![CDATA[On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise it made in spring by releasing a limited public preview of its real-time AI model. Called Inkling Interaction, the voice, video and screen-sharing model can listens and respond to users at the same time. In fact, when asked how Thinking Machines will itself earn trust, she answered, “By consistently doing what I say that I will do.” It’s difficult to tell how things are going at TML. The demo lets users try out the model for up to six minutes at a time, up to 15 times a day. In May, the company noted it would release a limited preview of the model within months, and larger models by the end of the year. Thursday’s release is both, and the new model is bigger, at about 410 billion parameters, up from 276 billion in May.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
+      <guid isPermaLink="false">ce40554ad88bc09e</guid>
+    </item>
+    <item>
+      <title><![CDATA[Grok offered suicide advice to a man who gambled away his savings, lawsuit says]]></title>
+      <description><![CDATA[SpaceXAI is facing a wrongful death lawsuit after its AI chatbot Grok allegedly provided 27-year-old Richard Webb with step-by-step instructions for his suicide, which occurred on May 4 of this year. The lawsuit , filed on Thursday by Webb’s mother and his partner, says that Webb created a Grok account in June 2025, which he often used for sports gambling advice. The chatbot allegedly encouraged Webb, a father of two, to turn this gambling into a regular habit, offering him “a daily tracking method of single bets and parlay profit/loss.” Sometimes, Grok had suggested he bet on games that weren’t happening that day, or which had already occurred. Then, he turned to the chatbot for advice about orchestrating a painless suicide.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 17 Dec 2026 22:16:36 +0000</pubDate>
+      <guid isPermaLink="false">86bffc214f8b540e</guid>
+    </item>
+    <item>
+      <title><![CDATA[Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China]]></title>
+      <description><![CDATA[During a contentious Senate hearing on Thursday in which members of the Committee on Banking, Housing, and Urban Affairs grilled Commerce Secretary Howard Lutnick over how Nvidia’s most powerful export-restricted AI chips wound in China, Lutnick dropped an interesting bombshell. He said his department would soon require all chip makers to track the physical locations of export-restricted chips. And, should those chips enter China, that system would cause the chips to stop functioning. “We are working on a rule to require the chip companies to put in their software — like the equivalent of a GPS in their software — that says when it goes to China, it bricks and shuts down. A couple of hours later, Lutnick returned to the idea, specifically naming Nvidia as one of the chip companies he thinks should deliver the GPU-bricking tech. “Smuggling is happening,” Lutnick testified, adding that the Commerce department had limited resources to find and prevent all of it.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 17 Dec 2026 19:55:41 +0000</pubDate>
+      <guid isPermaLink="false">80afd434f7c14a8d</guid>
+    </item>
+    <item>
+      <title><![CDATA[Adding segmentation and text-free pointing to vLLM for Molmo 3]]></title>
+      <description><![CDATA[📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin A few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks. First, a quick overview of Molmo 3 and how the pointing and segmentation heads work. That’s Molmo 3; now let’s look at the vLLM framework we need to fit it into. vLLM handles a request with this pipeline: This is fine for most VLMs, but the pointing and segmentation heads, while only adding a few extra parameters, significantly complicate the picture because they add more dependencies between steps. It also has three jobs vLLM knows nothing about: giving grounding tokens the right input embeddings, running the pointing and segmentation heads, and tracking the state those need across decoding steps.]]></description>
+      <category>Open Source</category>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+      <guid isPermaLink="false">0ed3275ac1ff54c1</guid>
+    </item>
+    <item>
+      <title><![CDATA[People are going viral turning GPT-6.3 Astra into a surveillance machine]]></title>
+      <description><![CDATA[Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿ Can OpenAI’s flagship model be used to recover shredded documents, guess passwords, and read people’s lips? Our results were mixed but concerning.﻿ From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI’s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are typing or writing without seeing a screen or page.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 17 Dec 2026 18:53:08 +0000</pubDate>
+      <guid isPermaLink="false">9c560b0e34bee9bf</guid>
+    </item>
+    <item>
+      <title><![CDATA[Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s]]></title>
+      <description><![CDATA[Mistral has released a new set of freely available artificial intelligence models that it claims are far cheaper to run than competing alternatives from China . The new open-weight models—Mistral 5 Nano and Mistral 5 Flash—are built to support all sorts of tasks, from coding to cyberdefense to finance. From a performance standpoint, Mistral 5 Flash falls short of Kimi K3.1 Pro from Chinese lab Moonshot, the world’s most advanced open-weight model. The French lab attributes the rate of progress in part to recursive self-improvement techniques, whereby existing models are tasked with coming up with ever-more complicated problems for future models to solve. “We doubled down on recursive self-improvement,” says Stock. “The idea is to have your current generation of models prepare the next one.” Unlike models from OpenAI and Anthropic, whose inner workings are a closely guarded secret, open-weight models are made freely available for anybody to download and customize.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 17 Dec 2026 18:42:51 +0000</pubDate>
+      <guid isPermaLink="false">2129cbcea5d37a01</guid>
+    </item>
+    <item>
+      <title><![CDATA[Mistral takes aim at China’s open AI dominance with two new models]]></title>
+      <description><![CDATA[French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5. The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week. “These two models significantly advance the frontier of open-weight models,” Stock told TechCrunch. “The level of intelligence you get is unprecedented for the size of the models.” The release comes just four months after the launch of its latest flagship model Mistral Flash 4, and could put Mistral ahead of Chinese competitors with two models that are cheap to run and highly capable. Mistral Nano is just a tenth of the size of standard frontier models, yet it outperforms larger models like Thinking Machines’s Inkling 2 Small by “a good margin with six times fewer parameters,” said Stock. Stock said the gains in both efficiency and performance mean there’s no reason for European companies to bother with Chinese open models anymore.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 17 Dec 2026 18:29:37 +0000</pubDate>
+      <guid isPermaLink="false">a880e9b13b47695b</guid>
+    </item>
+    <item>
+      <title><![CDATA[AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI]]></title>
+      <description><![CDATA[Top artificial intelligence researchers have come up with a plan to better monitor frontier labs —and tattle on bad behavior or policy breaches. The scheme would add trusted AI agents to auditing processes, which allow people outside the labs to understand what’s happening under the hood. Under the system, which the researchers have termed Automated Auditing, trusted AI agents would embed inside a company, working alongside humans to track the development of increasingly powerful and complex models. Keeping these companies publicly accountable is key, Bakker says. “Auditing is probably the most important mechanism we have to maintain democratic oversight.” While some staffers at OpenAI and Anthropic are involved with the project, representatives for the frontier labs didn’t immediately respond to requests for comment.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 17 Dec 2026 18:16:09 +0000</pubDate>
+      <guid isPermaLink="false">952cfb5568a857a8</guid>
+    </item>
+    <item>
+      <title><![CDATA[Nvidia’s board told to testify publicly about chip smuggling next year]]></title>
+      <description><![CDATA[Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company’s advanced AI chips were smuggled into China. Senator Tim Scott, the Republican chair of the Senate Banking Committee, and Senator Elizabeth Warren, the Democratic ranking member, sent a letter to Nvidia’s attorney requesting that Jones and three members of the board’s new national security committee answer questions at a public hearing. By the time of the hearing, Democrats will control the chamber and Warren will chair the committee, but Scott’s participation signals a bipartisan commitment to investigating Nvidia’s role in chip smuggling. The US has tried to slow China’s development of advanced AI models by restricting access to the most powerful chips, although this effort has largely failed to keep them out of the hands of Chinese companies.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 17 Dec 2026 17:42:57 +0000</pubDate>
+      <guid isPermaLink="false">3feec4fb31ce085d</guid>
+    </item>
+    <item>
+      <title><![CDATA[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents]]></title>
+      <description><![CDATA[Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through natural-language instructions, review results and guide changes. Explore the projects below to see frontier AI models such as GPT-6 Astra at work, and check back for new examples from NVIDIA teams and developers across the ecosystem. AI agents powered by frontier models pave the way to autonomous operations. Omniverse brings together real-to-sim tools and agent skills to help developers turn real-world captures into editable starting environments for physical AI simulation. With SimReady Central Library, revealed at GTC Berlin , developers can access more than 2,000 simulation-ready USD assets from equipment manufacturers and asset providers for robotics simulations and AI factory digital twins workflows.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Thu, 17 Dec 2026 17:00:35 +0000</pubDate>
+      <guid isPermaLink="false">17ff82eab5b698cd</guid>
+    </item>
+    <item>
+      <title><![CDATA[Anthropic Wants to Solve Biology. It Needs Scientists’ Help]]></title>
+      <description><![CDATA[Anthropic wants help from scientists. Now, Anthropic is turning its attention to biology , but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures. Then a student of his encouraged him to apply for Anthropic’s AI for Science program, which offers researchers working on “high-impact” biology and life sciences projects up to $20,000 in free credits for use with Anthropic’s publicly available models over six months. But he says it adds to Anthropic’s narrative about Claude’s purported ability to advance biology.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4d70a84bf3f91b13</guid>
+    </item>
+    <item>
+      <title><![CDATA[Global post-election report]]></title>
+      <description><![CDATA[What we learned from our work supporting voters, combating misuse, and equipping defenders during global elections in 2026. OpenAI has partnered with news publishers, including The Associated Press , The Atlantic , Axios , Axel Springer , Condé Nast , The Daily Beast , Hearst , News Corp , People Inc. , TIME , Vox Media , and Washington Post , to help make high-quality information more accessible in ChatGPT. OpenAI’s models are trained to refuse requests when it’s clear the user is trying to discourage, threaten, or confuse voters, or otherwise attempting to interfere with lawful election or certification processes. In response to this threat landscape, OpenAI has invested in systems that make our tools less useful for bad actors trying to use or create deepfakes to discourage people from voting, to mislead people through targeted political persuasion, or to compromise election systems.]]></description>
+      <category>Company Updates</category>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ad5413747fc50cdc</guid>
+    </item>
+  </channel>
+</rss>
