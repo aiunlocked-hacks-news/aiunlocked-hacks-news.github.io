@@ -1,0 +1,86 @@
+{
+  "total_articles": 204,
+  "today": 1,
+  "categories": 5,
+  "category_list": [
+    {
+      "category": "Research Papers",
+      "cnt": 121
+    },
+    {
+      "category": "Industry",
+      "cnt": 63
+    },
+    {
+      "category": "Company Updates",
+      "cnt": 9
+    },
+    {
+      "category": "Research",
+      "cnt": 8
+    },
+    {
+      "category": "Tutorials",
+      "cnt": 3
+    }
+  ],
+  "colours": {
+    "Research": "#6C5CE7",
+    "Industry": "#00B894",
+    "Company Updates": "#0984E3",
+    "Open Source": "#E17055",
+    "Research Papers": "#A29BFE",
+    "Tutorials": "#FDCB6E"
+  },
+  "trending": [
+    {
+      "keyword": "OpenAI",
+      "count": 6
+    },
+    {
+      "keyword": "ai agent",
+      "count": 5
+    },
+    {
+      "keyword": "RAG",
+      "count": 5
+    },
+    {
+      "keyword": "Gemini",
+      "count": 4
+    },
+    {
+      "keyword": "Claude",
+      "count": 4
+    },
+    {
+      "keyword": "Google",
+      "count": 3
+    },
+    {
+      "keyword": "Anthropic",
+      "count": 3
+    },
+    {
+      "keyword": "large language model",
+      "count": 3
+    },
+    {
+      "keyword": "multimodal",
+      "count": 3
+    },
+    {
+      "keyword": "machine learning",
+      "count": 3
+    },
+    {
+      "keyword": "LLM",
+      "count": 3
+    },
+    {
+      "keyword": "ai safety",
+      "count": 2
+    }
+  ],
+  "built_at": "2026-12-26T14:37:14.289739"
+}
