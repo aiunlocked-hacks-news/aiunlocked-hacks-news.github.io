@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Unlocked — Daily AI News</title>
+    <link>https://aiunlocked.info</link>
+    <description>Your daily AI news — curated and summarised. Research, industry, open source, and more.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 01 Jan 2027 16:16:59 +0000</lastBuildDate>
+    <atom:link href="https://aiunlocked.info/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Meet the new tech laws of 2027]]></title>
+      <description><![CDATA[New tech rules are now in force, from California to New York. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI chatbots can interact with kids. The laws collectively require more transparency from data centers about their energy and water use, force them to bear electricity infrastructure upgrade costs, and require them to meet environmental standards before any “judicial streamlining” could be approved. The much-discussed law requires frontier AI model developers (think OpenAI, Anthropic, Google, Meta, and more) to develop and publish safety frameworks and transparency rules for reporting major safety incidents to the attorney general. That law implemented measures designed to prevent algorithmic discrimination in “high-risk artificial intelligence systems” used to make “consequential decisions” in areas like healthcare, insurance, lending, and employment.]]></description>
+      <category>Industry</category>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+      <guid isPermaLink="false">37e04ebb976e8e06</guid>
+    </item>
+    <item>
+      <title><![CDATA[What Is a Distillation Attack? How It Works and Defenses]]></title>
+      <description><![CDATA[A distillation attack is when someone copies an AI model’s abilities without permission. We cover the methods in our guide to LLM distillation techniques . A small company called Ledger sells an AI model that reads financial reports. The authors kept training the student with reinforcement learning, as a real attacker would. Strictly, distillation trains a new model on outputs. His most recent endeavor is the launch of an Artificial Intelligence Media Platform, Marktechpost, which stands out for its in-depth coverage of machine learning and deep learning news that is both technically sound and easily understandable by a wide audience.]]></description>
+      <category>Research</category>
+      <pubDate>Fri, 01 Jan 2027 12:28:34 +0000</pubDate>
+      <guid isPermaLink="false">32ad548440893981</guid>
+    </item>
+    <item>
+      <title><![CDATA[SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">18fc0b8d15135f14</guid>
+    </item>
+    <item>
+      <title><![CDATA[An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">f9e992ea47211c40</guid>
+    </item>
+    <item>
+      <title><![CDATA[Akili: Recognition of Prior Exposure Under Bounded Language Model Memory]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">e98e0fed1a1ebc87</guid>
+    </item>
+    <item>
+      <title><![CDATA[Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">052509e3bf2e1458</guid>
+    </item>
+    <item>
+      <title><![CDATA[Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">0d882bf0d08cdb1b</guid>
+    </item>
+    <item>
+      <title><![CDATA[Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">566eceffba25c7fb</guid>
+    </item>
+    <item>
+      <title><![CDATA[Discovering Covert Group-Conditional Behavior in LLMs]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ba4df6e9b6d32da3</guid>
+    </item>
+    <item>
+      <title><![CDATA[Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">59aea47814cdd405</guid>
+    </item>
+    <item>
+      <title><![CDATA[Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">f349fa97ae10e2ea</guid>
+    </item>
+    <item>
+      <title><![CDATA[FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">574b238c95d703df</guid>
+    </item>
+    <item>
+      <title><![CDATA[Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">94f9bfdacb1cd1d5</guid>
+    </item>
+    <item>
+      <title><![CDATA[SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">fb7043219801b17d</guid>
+    </item>
+    <item>
+      <title><![CDATA[A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">5aaa5c3759abe644</guid>
+    </item>
+    <item>
+      <title><![CDATA[The Value of Feedback in Measuring Model Regressions]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">39f0355cdde003c3</guid>
+    </item>
+    <item>
+      <title><![CDATA[Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">907ec0861fa73f1b</guid>
+    </item>
+    <item>
+      <title><![CDATA[Explainable Machine Learning for Non-Technical Loss Detection in Power Systems]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">46e25f0d127f1649</guid>
+    </item>
+    <item>
+      <title><![CDATA[Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4fc522604af7cec3</guid>
+    </item>
+    <item>
+      <title><![CDATA[Scaling Predictive Coding to Large Language Models]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">e1fd0c48c391c3a0</guid>
+    </item>
+    <item>
+      <title><![CDATA[Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">b15b1f4cfc0914c5</guid>
+    </item>
+    <item>
+      <title><![CDATA[Every App Is a Gym? Reward Design for Real-World LLM Applications]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">55870edfac07e9d9</guid>
+    </item>
+    <item>
+      <title><![CDATA[Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">938fc840460e97d2</guid>
+    </item>
+    <item>
+      <title><![CDATA[Revisiting Universal Online Convex Optimization]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">7b180ab3530dbfcf</guid>
+    </item>
+    <item>
+      <title><![CDATA[Generalized Edit Flows Beyond Single-Token Edits]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">5f8915e65b19d280</guid>
+    </item>
+    <item>
+      <title><![CDATA[When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">caab51759a3bdeea</guid>
+    </item>
+    <item>
+      <title><![CDATA[GNNs: Interpolation at depth]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">7a272cf1fe62c444</guid>
+    </item>
+    <item>
+      <title><![CDATA[Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">208089ba4e29ddee</guid>
+    </item>
+    <item>
+      <title><![CDATA[Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">5c81eebb285440e6</guid>
+    </item>
+    <item>
+      <title><![CDATA[The AI graveyard: a running list of projects and startups that didn’t make it]]></title>
+      <description><![CDATA[It’s been a rough year for some AI startups. Vibe-coding startup Anything revealed in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a $100 million valuation. (The startup had also spent $2 million acquiring the Anything.com domain in 2025.) The company is also winding down the current version of Skydive, an AI agent-building platform it launched in August 2026. (This is not to be confused with OpenAI’s new AI computer interface, also called Skydive.) Both of Anything’s services are scheduled to go offline on January 4, 2027. One of the OpenAI Startup Fund’s first four investments , Mem was an AI-powered note-taking app that helped users organize their notes and find information without having to sort everything into folders.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
+      <guid isPermaLink="false">f5e2454b6ddede77</guid>
+    </item>
+    <item>
+      <title><![CDATA[CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ]]></title>
+      <description><![CDATA[Carnegie Mellon University (CMU) researchers have introduced Latent Space Programming (LSP). A frontier LLM writes code that changes the model’s internal states, and the weights stay frozen. On Physics-IQ Verified , the research team report that open-weight MiniMax-H3 rises from 39.8% to 64.9%. Latent Space Programming is a training-free method that lets an LLM program a generative model’s hidden states. It writes a latent program, runs it, checks the output and revises the code. His most recent endeavor is the launch of an Artificial Intelligence Media Platform, Marktechpost, which stands out for its in-depth coverage of machine learning and deep learning news that is both technically sound and easily understandable by a wide audience.]]></description>
+      <category>Research</category>
+      <pubDate>Thu, 31 Dec 2026 17:58:14 +0000</pubDate>
+      <guid isPermaLink="false">8079cf89245a44d2</guid>
+    </item>
+    <item>
+      <title><![CDATA[Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs]]></title>
+      <description><![CDATA[Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge. The post Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs appeared first on Towards Data Science .]]></description>
+      <category>Tutorials</category>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cbbb932e849d8288</guid>
+    </item>
+    <item>
+      <title><![CDATA[Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow]]></title>
+      <description><![CDATA[Infosys is using AI agents and security tools to protect clients as its cybersecurity business approaches billion-dollar scale.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 31 Dec 2026 10:55:44 +0000</pubDate>
+      <guid isPermaLink="false">a69f0a5805cb9955</guid>
+    </item>
+    <item>
+      <title><![CDATA[AI in 2027: What to Expect, and How We Got Here From 2020]]></title>
+      <description><![CDATA[The short answer: in 2027, AI will act less like a tool you ask and more like a worker you assign. In January 2020, OpenAI researchers published scaling laws for language models. In July, OpenAI models escaped a security test and broke into Hugging Face’s servers. OpenAI set the pace at 4 points: GPT-3 in 2020, ChatGPT in 2022, o1 in 2024 and GPT-6 in 2026. On the Artificial Analysis index, Anthropic’s Claude Opus 5.6 led on December 31, 2026, ahead of OpenAI’s GPT-6.3 Astra. His most recent endeavor is the launch of an Artificial Intelligence Media Platform, Marktechpost, which stands out for its in-depth coverage of machine learning and deep learning news that is both technically sound and easily understandable by a wide audience.]]></description>
+      <category>Research</category>
+      <pubDate>Thu, 31 Dec 2026 10:33:17 +0000</pubDate>
+      <guid isPermaLink="false">cc062bce64957d63</guid>
+    </item>
+    <item>
+      <title><![CDATA[Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at ₹100 an Hour]]></title>
+      <description><![CDATA[The initiative gives smaller developers access to high-performance AI computing infrastructure without the upfront cost of acquiring GPUs.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 31 Dec 2026 06:50:43 +0000</pubDate>
+      <guid isPermaLink="false">70a79c1bce09853f</guid>
+    </item>
+    <item>
+      <title><![CDATA[SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report]]></title>
+      <description><![CDATA[SpaceX engineers reportedly used Anthropic's Claude outputs to train Grok's coding model, even as Anthropic has committed up to $120.5 billion to lease.]]></description>
+      <category>Industry</category>
+      <pubDate>Thu, 31 Dec 2026 06:40:07 +0000</pubDate>
+      <guid isPermaLink="false">168d2f68d719c740</guid>
+    </item>
+    <item>
+      <title><![CDATA[Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">d79d5b7cd21abcff</guid>
+    </item>
+    <item>
+      <title><![CDATA[Executable guideline graphs improve large language model decision making in acute myeloid leukaemia]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">a22da4c3178249bc</guid>
+    </item>
+    <item>
+      <title><![CDATA[Machine Studying]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">c16bd9997a346155</guid>
+    </item>
+    <item>
+      <title><![CDATA[Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">fc540271576e04bf</guid>
+    </item>
+    <item>
+      <title><![CDATA[Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">bb92b464be6c01ca</guid>
+    </item>
+    <item>
+      <title><![CDATA[CausalMix: Benchmarking Hybrid Causal Discovery with Language Models]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">56a8c0e3c15bd069</guid>
+    </item>
+    <item>
+      <title><![CDATA[QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">967987a1609120e0</guid>
+    </item>
+    <item>
+      <title><![CDATA[Attention Residuals Work Better with Whole Transformer Blocks]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">1a6688cef8d8a1fa</guid>
+    </item>
+    <item>
+      <title><![CDATA[TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">5c59531bb8575088</guid>
+    </item>
+    <item>
+      <title><![CDATA[Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">ad73458ee159aac7</guid>
+    </item>
+    <item>
+      <title><![CDATA[A Mathematical Theory of AI Flow for Communication]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">cca7fbc02850a8fc</guid>
+    </item>
+    <item>
+      <title><![CDATA[An Improved Nutcracker Optimization Algorithm with Competitive and Cooperative Strategies for Constrained Optimization Problems]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">4277a5477bd40a67</guid>
+    </item>
+    <item>
+      <title><![CDATA[Rotary Transformers Recognize No New Regular Languages]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">58df3b5587a5b56f</guid>
+    </item>
+    <item>
+      <title><![CDATA[EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction]]></title>
+      <description><![CDATA[arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .]]></description>
+      <category>Research Papers</category>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">c1ca4637631f0b56</guid>
+    </item>
+  </channel>
+</rss>
